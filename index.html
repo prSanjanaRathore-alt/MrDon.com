@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080807">
+<meta name="description" content="MrDON — independent music artist. The sound. The shadow. The legacy.">
+<meta property="og:title" content="MrDON — Beyond the Ordinary">
+<meta property="og:description" content="Enter the official MrDON music universe.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/don-hero.webp">
+<title>MrDON — Beyond the Ordinary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080807;--panel:#11110f;--ivory:#eee9df;--muted:#aaa398;--gold:#b69a68;--red:#8e1b25;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--ivory);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.grain:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.075;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+header{height:78px;position:fixed;z-index:20;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:linear-gradient(#080807ed,#080807a8);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.16em}.brand img{width:35px;height:35px;object-fit:cover;border-radius:50%;filter:grayscale(1);border:1px solid #b69a6866}
+nav{display:flex;gap:28px;align-items:center}nav a,.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#c9c0b1}nav a:hover{color:var(--gold)}.nav-cta{border:1px solid #b69a6866;padding:11px 16px}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ivory);padding:8px 12px}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;overflow:hidden;padding:130px 8vw 80px;background:radial-gradient(ellipse at 75% 48%,#43131766,transparent 42%),linear-gradient(90deg,#080807 0%,#080807ed 38%,#08080755 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),transparent 24%,transparent 75%,var(--bg)),linear-gradient(90deg,var(--bg) 0%,transparent 72%);pointer-events:none}
+.hero-photo{position:absolute;right:5%;bottom:0;height:91%;width:54%;object-fit:cover;object-position:center 28%;opacity:.82;filter:grayscale(.22) contrast(1.08);mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 82%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 82%,transparent 100%)}
+.hero-copy{position:relative;z-index:2;max-width:660px}.eyebrow{color:var(--gold);display:flex;align-items:center;gap:13px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font:500 clamp(76px,14vw,190px)/.78 "Cormorant Garamond",serif;letter-spacing:.035em;margin:34px 0 25px;text-shadow:0 10px 50px #000}.hero-tag{font:400 clamp(15px,2vw,21px) "DM Sans",sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#e5ddcf}.hero-desc{color:#b8b0a4;max-width:410px;line-height:1.8;font-size:13px;margin:22px 0 34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid #b69a6877;text-transform:uppercase;letter-spacing:.16em;font-size:10px;transition:.25s}.btn.primary{background:var(--gold);color:#111;border-color:var(--gold)}.btn:hover{transform:translateY(-3px);border-color:var(--ivory)}.hero-index{position:absolute;z-index:3;right:6vw;bottom:45px;color:#bdb3a4;font-size:9px;letter-spacing:.2em;writing-mode:vertical-rl}
+section{padding:110px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px}.section-head h2{font:500 clamp(42px,6vw,72px)/.95 "Cormorant Garamond",serif;margin:12px 0 0}.section-head p{max-width:330px;color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+.music{background:linear-gradient(180deg,#0c0c0a,#11100e 55%,#090908)}.music-feature{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#0b0b09;min-height:310px}.record-art{position:relative;min-height:310px;overflow:hidden;background:radial-gradient(circle,#592027,#100c0b 66%);display:grid;place-items:center}.record-art:before,.record-art:after{content:"";position:absolute;border:1px solid #d5bd8b55;border-radius:50%;width:250px;height:250px}.record-art:after{width:210px;height:210px}.record-mark{font:600 55px "Cormorant Garamond",serif;letter-spacing:.1em;color:#e7d9bb;z-index:1}.record-copy{padding:48px;display:flex;flex-direction:column;justify-content:center}.record-copy h3{font:500 42px "Cormorant Garamond",serif;margin:12px 0}.record-copy p{color:var(--muted);font-size:12px;line-height:1.8;max-width:390px}.platform-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.platform{border:1px solid var(--line);padding:20px;display:flex;justify-content:space-between;align-items:center;transition:.2s}.platform:hover{border-color:var(--gold);background:#b69a680d}.platform span:first-child{font-size:12px;letter-spacing:.08em}.arrow{color:var(--gold)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.about-image{position:relative}.about-image img{width:100%;display:block;max-height:560px;object-fit:cover;object-position:center 28%;filter:grayscale(.28)}.about-image:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid #b69a6866;z-index:-1}.about-copy h2{font:500 clamp(44px,6vw,76px)/.92 "Cormorant Garamond",serif;margin:16px 0 26px}.about-copy p{font-size:13px;line-height:2;color:#b8b0a4;max-width:470px}.signature{font:italic 30px "Cormorant Garamond",serif;color:var(--gold);margin-top:25px}
+.origin{background:#0d0d0b}.doc-card{position:relative;min-height:390px;overflow:hidden;border:1px solid var(--line);display:flex;align-items:end;padding:40px;background:#17100e}.doc-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.48;filter:grayscale(.4)}.doc-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050505 0%,transparent 90%)}.doc-content{position:relative;z-index:1;max-width:580px}.doc-content h3{font:500 clamp(40px,6vw,68px) "Cormorant Garamond",serif;margin:12px 0}.doc-content p{color:#c5bbae;font-size:12px;line-height:1.8}.play{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);background:#08080799;color:var(--ivory);font-size:18px;cursor:pointer;margin-bottom:22px}.doc-embed{display:none;position:absolute;inset:0;z-index:3;background:#000}.doc-embed iframe{width:100%;height:100%;border:0}.doc-embed.show{display:block}
+.social{padding-top:85px;padding-bottom:85px}.social-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.social-link{padding:26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:100px;display:flex;justify-content:space-between;align-items:center;transition:.2s}.social-link:hover{background:#b69a680d;color:var(--gold)}.social-link strong{font:500 25px "Cormorant Garamond",serif}.social-link small{display:block;color:var(--muted);font-size:9px;letter-spacing:.15em;text-transform:uppercase;margin-top:5px}
+footer{padding:34px 8vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;color:#8f887e;font-size:10px;letter-spacing:.12em}.footer-brand{font:500 26px "Cormorant Garamond",serif;color:var(--ivory);letter-spacing:.16em}.top{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){header{height:68px;padding:0 5vw}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#090908;padding:22px 6vw 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero{padding:130px 7vw 80px;align-items:flex-start;min-height:92svh}.hero-photo{right:-24%;height:72%;width:100%;opacity:.5;object-position:center 20%;mask-image:linear-gradient(0deg,#000,transparent 95%);-webkit-mask-image:linear-gradient(0deg,#000,transparent 95%)}.hero-copy{margin-top:35px}.hero-index{display:none}section{padding:78px 7vw}.section-head{display:block;margin-bottom:32px}.section-head p{margin-top:18px}.music-feature{grid-template-columns:1fr}.record-art{min-height:230px}.record-copy{padding:30px}.platform-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:42px}.about-image{max-width:520px}.doc-card{min-height:430px;padding:25px}.social-grid{grid-template-columns:1fr 1fr}.social-link{padding:20px;min-height:88px}.social-link strong{font-size:22px}footer{padding:28px 7vw;flex-wrap:wrap}}
+@media(max-width:420px){.platform-grid,.social-grid{grid-template-columns:1fr}.hero-tag{letter-spacing:.2em}.btn{padding:0 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+</head>
+<body class="grain">
+<header>
+  <a class="brand" href="#home" aria-label="MrDON home"><img src="assets/don-mark.webp" alt=""><span>MrDON</span></a>
+  <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">MENU</button>
+  <nav id="nav">
+    <a href="#music">Music</a><a href="#about">The Artist</a><a href="#origin">Origin Story</a><a href="#connect">Connect</a>
+    <a class="nav-cta" href="https://open.spotify.com/artist/1ZRkGB058yND6Oh9WHixcS" target="_blank" rel="noopener">Listen ↗</a>
+  </nav>
+</header>
+
+<main id="home">
+<section class="hero">
+  <img class="hero-photo" src="assets/don-hero.webp" alt="DON in a black suit and signature fedora">
+  <div class="hero-copy reveal">
+    <div class="eyebrow">Independent Music Artist · Official Universe</div>
+    <h1>DON<span style="color:var(--gold)">.</span></h1>
+    <div class="hero-tag">Beyond the Ordinary.</div>
+    <p class="hero-desc">A world built on sound, ambition and a signature that stays. Step inside the music universe of MrDON.</p>
+    <div class="actions"><a class="btn primary" href="#music">Explore the music&nbsp; ↗</a><a class="btn" href="#origin">Watch the story</a></div>
+  </div>
+  <div class="hero-index">THE SOUND · THE SHADOW · THE LEGACY</div>
+</section>
+
+<section class="music" id="music">
+  <div class="section-head reveal"><div><div class="eyebrow">01 / The music vault</div><h2>Listen to DON.</h2></div><p>Music first. Everything else is atmosphere. Choose your platform and enter the sound.</p></div>
+  <div class="music-feature reveal">
+    <div class="record-art"><div class="record-mark">MrDON</div></div>
+    <div class="record-copy"><div class="eyebrow">Official artist profiles</div><h3>The sound is the legacy.</h3><p>Discover the music of DON on official streaming platforms. New releases and project details will appear here as the catalogue is updated.</p><a class="btn primary" style="width:max-content" href="https://open.spotify.com/artist/1ZRkGB058yND6Oh9WHixcS" target="_blank" rel="noopener">Listen on Spotify ↗</a></div>
+  </div>
+  <div class="platform-grid reveal">
+    <a class="platform" href="https://open.spotify.com/artist/1ZRkGB058yND6Oh9WHixcS" target="_blank" rel="noopener"><span>Spotify</span><span class="arrow">↗</span></a>
+    <a class="platform" href="https://music.apple.com/in/artist/mrdon/1877418472" target="_blank" rel="noopener"><span>Apple Music</span><span class="arrow">↗</span></a>
+    <a class="platform" href="https://music.youtube.com/@mrdonai" target="_blank" rel="noopener"><span>YouTube Music</span><span class="arrow">↗</span></a>
+    <a class="platform" href="https://youtube.com/@mrdonai" target="_blank" rel="noopener"><span>YouTube</span><span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-grid">
+    <div class="about-image reveal"><img src="assets/don-origin.webp" alt="DON seated in a cinematic office setting"></div>
+    <div class="about-copy reveal"><div class="eyebrow">02 / The man behind the name</div><h2>Quiet moves.<br><em style="color:var(--gold)">Loud legacy.</em></h2>
+      <p>Behind the name DON is a dreamer with an extraordinary vision. Coming from a middle-class background, he believes beginnings do not define destinations.</p>
+      <p>Driven by music, creativity and ambition, DON is building his own identity — one sound, one story and one chapter at a time.</p>
+      <p>This is not the end of a story. This is the beginning of a universe.</p>
+      <div class="signature">— MrDON</div>
+    </div>
+  </div>
+</section>
+
+<section class="origin" id="origin">
+  <div class="section-head reveal"><div><div class="eyebrow">03 / The origin story</div><h2>Every story has<br>a beginning.</h2></div><p>A closer look at the journey, the vision and the person behind the signature hat.</p></div>
+  <div class="doc-card reveal">
+    <img src="assets/don-hero.webp" alt="" loading="lazy">
+    <div class="doc-content"><button class="play" id="playDoc" aria-label="Play documentary">▶</button><div class="eyebrow">The DON documentary</div><h3>The Origin Story.</h3><p>Watch the official documentary on YouTube.</p><a class="btn" href="https://youtu.be/cKq3MYoEzPk" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+    <div class="doc-embed" id="docEmbed" aria-label="YouTube documentary player"><iframe id="docFrame" title="MrDON documentary" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section class="social" id="connect">
+  <div class="section-head reveal"><div><div class="eyebrow">04 / Stay connected</div><h2>Follow the universe.</h2></div><p>Official channels. New music, visuals and the next chapter — wherever you follow.</p></div>
+  <div class="social-grid reveal">
+    <a class="social-link" href="https://www.instagram.com/mrdon.ai" target="_blank" rel="noopener"><span><strong>Instagram</strong><small>@mrdon.ai</small></span><span class="arrow">↗</span></a>
+    <a class="social-link" href="https://youtube.com/@mrdonai" target="_blank" rel="noopener"><span><strong>YouTube</strong><small>@mrdonai</small></span><span class="arrow">↗</span></a>
+    <a class="social-link" href="https://music.youtube.com/@mrdonai" target="_blank" rel="noopener"><span><strong>YouTube Music</strong><small>Listen</small></span><span class="arrow">↗</span></a>
+    <a class="social-link" href="https://open.spotify.com/artist/1ZRkGB058yND6Oh9WHixcS" target="_blank" rel="noopener"><span><strong>Spotify</strong><small>Artist profile</small></span><span class="arrow">↗</span></a>
+    <a class="social-link" href="https://music.apple.com/in/artist/mrdon/1877418472" target="_blank" rel="noopener"><span><strong>Apple Music</strong><small>Artist profile</small></span><span class="arrow">↗</span></a>
+    <a class="social-link" href="https://snapchat.com/t/FrGhVVn5" target="_blank" rel="noopener"><span><strong>Snapchat</strong><small>Connect</small></span><span class="arrow">↗</span></a>
+  </div>
+</section>
+</main>
+<footer><div><div class="footer-brand">MrDON.</div><div style="margin-top:6px">THE SOUND. THE SHADOW. THE LEGACY.</div></div><div>© <span id="year"></span> MrDON · BEYOND THE ORDINARY.</div><a class="top" href="#home">BACK TO TOP ↑</a></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('playDoc').addEventListener('click',()=>{const box=document.getElementById('docEmbed');document.getElementById('docFrame').src='https://www.youtube-nocookie.com/embed/cKq3MYoEzPk?autoplay=1&rel=0';box.classList.add('show')});
+</script>
+</body></html>
